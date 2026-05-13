@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#390c01",
+                        "inverse-surface": "#2f3131",
+                        "tertiary-fixed-dim": "#ffb59e",
+                        "surface": "#f9f9f9",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#894935",
+                        "surface-container-highest": "#e2e2e2",
+                        "secondary-fixed": "#a4f0e9",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#89d4cd",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#4355b9",
+                        "on-primary-container": "#cacfff",
+                        "primary-container": "#3f51b5",
+                        "tertiary-fixed": "#ffdbd0",
+                        "secondary": "#136964",
+                        "on-surface": "#1a1c1c",
+                        "outline": "#757684",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container": "#eeeeee",
+                        "primary-fixed": "#dee0ff",
+                        "tertiary": "#6c3220",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "primary-fixed-dim": "#bac3ff",
+                        "on-secondary-fixed": "#00201e",
+                        "on-primary-fixed": "#00105c",
+                        "on-error-container": "#93000a",
+                        "primary": "#24389c",
+                        "on-primary-fixed-variant": "#293ca0",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#713623",
+                        "on-background": "#1a1c1c",
+                        "surface-variant": "#e2e2e2",
+                        "secondary-container": "#a4f0e9",
+                        "outline-variant": "#c5c5d4",
+                        "inverse-primary": "#bac3ff",
+                        "surface-bright": "#f9f9f9",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "surface-dim": "#dadada",
+                        "on-tertiary-container": "#ffc6b4",
+                        "on-surface-variant": "#454652",
+                        "on-secondary-container": "#1d706a",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#00504b",
+                        "background": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "container-max": "1200px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Manrope"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md">
+<!-- TopNavBar -->
+<header class="bg-surface shadow-[0px_16px_24px_rgba(63,81,181,0.08)] sticky top-0 z-50">
+<nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-16">
+<div class="flex items-center gap-base">
+<span class="font-headline-md text-headline-md font-bold text-primary">VivaMente Eventos</span>
+</div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1 active:scale-95 transition-transform" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95 transition-transform" href="#">Register Event</a>
+</div>
+<div class="flex items-center gap-gutter">
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-low overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<img class="w-full h-full object-cover" data-alt="Abstract soft-focus background with gentle organic shapes and foliage patterns, reflecting a tranquil and nurturing atmosphere. The lighting is diffused and high-key, using a palette of soft teals, subtle indigos, and warm whites. This minimalist digital photography style evokes clarity and mental peace, perfectly aligned with a professional wellness platform's aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-iCBMZsS6zcDuTz0wpA7I0NQJOB2l22v7C1Zqs_LZWQJ5TWOJFn8jsyAHD1yvB-FxzArF2HIuE8Aznbe_mhJyoZH8FmQlocuFmzYqVI3Qx_sQTRKFqoIgr6nXZrU6y5E0ZvzSo0XeFystDA-rHYqEGgQ4JZBmLDlEgF3VJ309AjGJgtkqLESnDge1DFN_19QTBrpjizCycrXp8VJ8GbNnElKE1NZCgw8IavKiR_lFDOliyxwA--B_utUppAttMwgz_JJoBsdh9es"/>
+</div>
+<div class="max-w-container-max mx-auto relative z-10 flex flex-col items-center text-center">
+<h1 class="font-display-lg text-display-lg md:text-[56px] text-primary max-w-3xl mb-6">
+                    Nurturing Clarity for Student Wellness
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-12">
+                    Encontre o equilíbrio entre os estudos e a vida. Explore eventos, workshops e recursos criados para fortalecer sua saúde mental e bem-estar acadêmico.
+                </p>
+<!-- Search Integrated -->
+<div class="w-full max-w-2xl bg-surface-container-lowest rounded-xl p-2 shadow-[0px_16px_24px_rgba(63,81,181,0.08)] flex items-center border border-outline-variant">
+<span class="material-symbols-outlined text-outline px-4" data-icon="search">search</span>
+<input class="flex-grow bg-transparent border-none focus:ring-0 font-body-md text-on-surface py-3" placeholder="Buscar por workshops, palestras ou temas..." type="text"/>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label-md hover:opacity-90 active:scale-95 transition-all">
+                        Explorar
+                    </button>
+</div>
+</div>
+</section>
+<!-- Filters Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<div class="flex flex-wrap items-center justify-center gap-4">
+<button class="px-6 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md border border-secondary transition-all">Todos</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md border border-outline-variant hover:border-secondary transition-all">Workshops</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md border border-outline-variant hover:border-secondary transition-all">Palestras</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md border border-outline-variant hover:border-secondary transition-all">Retiros</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md border border-outline-variant hover:border-secondary transition-all">Meditação</button>
+</div>
+</section>
+<!-- Events List (Horizontal Modern Cards) -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 space-y-gutter">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Próximos Eventos</h2>
+<p class="font-body-md text-on-surface-variant">Reserve seu lugar em atividades pensadas para você.</p>
+</div>
+<a class="text-primary font-label-md hover:underline" href="#">Ver calendário completo</a>
+</div>
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_16px_24px_rgba(63,81,181,0.08)] flex flex-col md:flex-row hover:translate-y-[-2px] transition-transform duration-300 border border-surface-container">
+<div class="md:w-1/3 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A peaceful indoor meditation session in a sunlit, minimalist studio. A group of diverse young adults is sitting on yoga mats in soft-focused background, while the foreground shows a single lit candle and a green plant. The lighting is bright and airy with warm morning rays, creating a sense of serenity and focus. The overall palette is white, soft grey, and fresh green." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtje9CoI2qUxnbO2YYdtZ0tRk5ob62ckGyfAm_8qSPIZZlKWI4pTlWp8SAQMbrZkNsD9K1t747afIXkdgd2bRlFHCJVmVzv2DIf6PP_iaScHfO6GVNcJ5_rXWmMOwivGTxh5vB6arpOD_cONElaC4xgRkUP0CRpXnK3dE_FRI-WciGtaeHuGlpaqn6yigIzCh3QH0Y9Jd2Kkq7HDR-yqmzHZC-H9nJOvecOoVLM70yGjEHURVGXgdh1WQxcgA4kmRV9gbV-li_txo"/>
+</div>
+<div class="md:w-2/3 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="px-3 py-1 rounded-full bg-secondary-container/30 text-secondary text-label-sm font-bold uppercase tracking-wider">Workshop</span>
+<span class="text-secondary font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" data-icon="check_circle" data-weight="fill">check_circle</span>
+                                Inscrições Abertas
+                            </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Mindfulness para Estudantes: Gerenciando o Stress Acadêmico</h3>
+<p class="text-on-surface-variant font-body-md mb-6 line-clamp-2">Aprenda técnicas práticas de atenção plena para lidar com a pressão das provas e melhorar seu foco nos estudos diários.</p>
+<div class="flex flex-wrap gap-6 text-on-surface-variant font-label-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="calendar_today">calendar_today</span>
+                                15 de Outubro, 2024
+                            </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+                                Auditório Central - Campus Norte
+                            </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+                                14:00 - 17:00
+                            </div>
+</div>
+</div>
+<div class="mt-8 flex justify-end">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label-md hover:bg-primary-container transition-colors active:scale-95">Ver detalhes</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_16px_24px_rgba(63,81,181,0.08)] flex flex-col md:flex-row hover:translate-y-[-2px] transition-transform duration-300 border border-surface-container">
+<div class="md:w-1/3 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A group of university students engaged in a lively but calm discussion around a large wooden table in a modern, plant-filled lounge. Soft natural light illuminates their expressive, friendly faces. The environment is professional yet welcoming, with a clean aesthetic featuring minimalist furniture and a palette of warm wood, soft indigos, and neutral whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlUU62jJQeF8unXeWv-SyT0LRbEsQPQTWzDzxZyAxu1G49A6x4dhZKarQXSp0dzTxmSKOrxCHthSnwCE6b4ADx34zfnfZ2PhuTI0jZhjgnIIGTjURzYrnxhOqECKMnJpqbdPln-4jfnEP3FR6wSvQEprtM_wuWAN9l8l5uFr_hcfypOGeYZV7HWSns4to1QoimcqiMZUMNmtvo23GH74lubV2i1mwlGPa6ybG5sqaOHhil_oSihsQ9iQoSMdJaFx_8zfMm74xzJCA"/>
+</div>
+<div class="md:w-2/3 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="px-3 py-1 rounded-full bg-secondary-container/30 text-secondary text-label-sm font-bold uppercase tracking-wider">Palestra</span>
+<span class="text-error font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" data-icon="alarm">alarm</span>
+                                Poucas Vagas
+                            </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Conectando Mentes: O Poder do Apoio entre Pares</h3>
+<p class="text-on-surface-variant font-body-md mb-6 line-clamp-2">Uma conversa aberta sobre a importância das redes de apoio na universidade e como ajudar seus colegas em momentos difíceis.</p>
+<div class="flex flex-wrap gap-6 text-on-surface-variant font-label-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="calendar_today">calendar_today</span>
+                                22 de Outubro, 2024
+                            </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+                                Sala de Convenções B
+                            </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+                                19:00 - 21:00
+                            </div>
+</div>
+</div>
+<div class="mt-8 flex justify-end">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label-md hover:bg-primary-container transition-colors active:scale-95">Ver detalhes</button>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0px_16px_24px_rgba(63,81,181,0.08)] flex flex-col md:flex-row hover:translate-y-[-2px] transition-transform duration-300 border border-surface-container">
+<div class="md:w-1/3 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Top-down view of a minimalist workspace featuring an open journal with handwritten notes, a cup of herbal tea, and a small green succulent. The aesthetic is clean and calming, with soft afternoon shadows casting a gentle rhythm across the white tabletop. The composition suggests reflection, mental clarity, and personal growth in a modern, academic context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO65TBPUjVm8j6xUw9smtfO5vGE5G3--SAKkMelu7t1twqNop85YDJy33RXzMW-PPacpnvKmen_6naF0KOWZskIGZKUo3CwVE8lPbPhNapBGY0UuLN2am31uAaPQ6tcGF-hNHpWEZfxloPnfbq41JpGar4RF_l-jWu4RkSOYB6hWr0cN3nWd69YzK_p0kbL_YgkgxKwG2oMPJVYMKUrlkzOPPL48GazHqlUZvoNpxIme2A1qiPEi_LDXZifx88iopnlKVlhfJs3i8"/>
+</div>
+<div class="md:w-2/3 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="px-3 py-1 rounded-full bg-secondary-container/30 text-secondary text-label-sm font-bold uppercase tracking-wider">Retiro</span>
+<span class="text-on-surface-variant font-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" data-icon="lock">lock</span>
+                                Encerrado
+                            </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Escrita Terapêutica: Jornada de Autoconhecimento</h3>
+<p class="text-on-surface-variant font-body-md mb-6 line-clamp-2">Explore suas emoções através da escrita criativa e reflexiva em um ambiente seguro e acolhedor.</p>
+<div class="flex flex-wrap gap-6 text-on-surface-variant font-label-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="calendar_today">calendar_today</span>
+                                05 de Novembro, 2024
+                            </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+                                Centro de Bem-Estar
+                            </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+                                09:00 - 18:00
+                            </div>
+</div>
+</div>
+<div class="mt-8 flex justify-end">
+<button class="border border-primary text-primary px-8 py-3 rounded-lg font-label-md hover:bg-primary/5 transition-colors active:scale-95">Ver detalhes</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="bg-primary-container text-on-primary-container py-24 px-margin-mobile md:px-margin-desktop mt-12 overflow-hidden relative">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-16 relative z-10">
+<div class="md:w-1/2">
+<h2 class="font-display-lg text-headline-lg md:text-display-lg text-white mb-6">Mantenha-se Conectado</h2>
+<p class="font-body-lg text-primary-fixed mb-8">Inscreva-se na nossa newsletter para receber convites exclusivos para eventos, dicas de saúde mental e recursos para sua jornada acadêmica.</p>
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="flex-grow bg-white/10 border border-white/20 rounded-lg px-6 py-4 text-white placeholder-white/60 focus:ring-2 focus:ring-white outline-none" placeholder="Seu e-mail universitário" type="email"/>
+<button class="bg-white text-primary px-10 py-4 rounded-lg font-label-md font-bold hover:bg-surface-container transition-colors active:scale-95">Inscrever</button>
+</form>
+</div>
+<div class="md:w-1/2 flex justify-center">
+<div class="relative w-72 h-72 md:w-96 md:h-96">
+<div class="absolute inset-0 bg-white/10 rounded-full blur-3xl"></div>
+<img class="w-full h-full object-cover rounded-full shadow-2xl border-4 border-white/20" data-alt="A close-up of two people sharing a warm handshake in a bright, modern office space. The image is cropped to focus on the connection between hands. The lighting is crisp and energetic, with soft bokeh highlighting a clean, high-end professional environment. The color palette emphasizes clean whites, professional indigos, and soft grey tones, symbolizing community and support." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4lLa2oaN9cP9pfAsehBuu7gnIHKs3JxxiW2KC4Vt7JT_xj0-hRmHQhuS8x5526hplOC_ZRI8o4AvaWy7BVQ-nVM88t342YHv291OirW9JSakTUO1l2EI-wCSZY-3N7IBzyN5l7TYdrSWvZDZ2SJd_Y0ISVjQSMQoWAAJVNRtSMH6O7jZ8o5QrZGktGAjoEQ8RaIR2yhla9gHY7L-vv6vRleFtRmlTa9Qq3vNNuEYRpwq9t6Qb_OgRBcAe9lE8aOCJ99zGQjvIQhQ"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container mt-12">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-base max-w-container-max mx-auto gap-gutter min-h-[100px]">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">VivaMente Eventos</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 VivaMente Eventos. Nurturing Clarity for Student Wellness.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-gutter">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">About Us</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Mental Health Resources</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Upcoming Workshops</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Support</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+</body></html>
